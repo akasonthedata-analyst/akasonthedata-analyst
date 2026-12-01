@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi there, I'm Akason (Praise Nwaibe) 👋
 
-<!--
-**akasonthedata-analyst/akasonthedata-analyst** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 📊 Data Analyst | SQL Server • Tableau • Excel • Python
 
-Here are some ideas to get you started:
+I am a Data Analyst passionate about turning raw operational, real estate, and financial data into clear, actionable business insights. From cleaning and modeling relational databases in T-SQL to building interactive executive dashboards in Tableau, I enjoy solving real-world problems with data.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 Featured Portfolio Projects
+
+#### 🏥 [Healthcare Operations & Revenue Data Analysis](https://github.com)
+* **Tools:** T-SQL, Tableau Public
+* **Overview:** End-to-end analysis of hospital appointment operations, patient demographics, insurance coverage, and specialty revenue.
+* **Key Impact:** Identified a **72% appointment completion rate** (with **28% combined cancellation/no-show attrition**), peak April revenue (**$6,110**), and top-earning medical specialties led by **Cardiology ($3,440)**.
+* 🔗 **[View Live Tableau Dashboard](https://tableau.com)** | 💻 **[Explore SQL Code](https://github.com)**
+
+#### 🏠 [Nashville Housing Data Analysis & Cleaning](https://github.com)
+* **Tools:** T-SQL / SQL Server
+* **Overview:** Comprehensive SQL data cleaning and transformation of housing estate records—standardizing date formats, populating missing property addresses via self-joins, parsing address strings, and removing duplicate entries.
+* 💻 **[Explore SQL Code](https://github.com)**
+
+---
+
+### 🛠️ Technical Skills & Tools
+* **Database & Querying:** T-SQL / SQL Server (Joins, CTEs, Window Functions, Views, Data Cleaning & Standardization)
+* **Data Visualization & BI:** Tableau Public, Interactive Dashboards, KPI Tracking, Data Storytelling
+* **Spreadsheets & Programming:** Microsoft Excel (Pivot Tables, XLOOKUP, Data Cleaning), Python (Currently Learning)
+
+---
+
+### 📫 Connect With Me
+* **Tableau Public:** (https://public.tableau.com/app/profile/praise.nwaibe/viz/HealthCareOperationsRevenueAnalysis/HealthcareOperationsRevenueAnalysis//tableau.com)
+* **GitHub:**(https://github.com/akasonthedata-analyst/HealthCare-SQL-Analysis//github.com)
+
