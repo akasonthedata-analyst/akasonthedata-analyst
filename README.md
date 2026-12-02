@@ -1,3 +1,5 @@
+<img width="1828" height="779" alt="Dashboard 1 (1)" src="https://github.com/user-attachments/assets/4a0b85da-0e6c-4014-86bf-e328bf1453ee" />
+<img width="1901" height="1029" alt="Screenshot (8)" src="https://github.com/user-attachments/assets/82f013ed-d00f-49f9-904d-b458609a063c" />
 # Hi there, I'm Akason (Praise Nwaibe) 👋
 
 ### 📊 Data Analyst | SQL Server • Tableau • Excel • Python
